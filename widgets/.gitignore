@@ -1,0 +1,6 @@
+# Made by the widget checker
+*.svg
+*/kept/
+*/start.js
+*/index.html
+*/preview.json
