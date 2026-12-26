@@ -1,0 +1,42 @@
+{
+ "skill": "fdf2773c.5d7114e7",
+ "harness": "1.1",
+ "name": "Subscriber Goal",
+ "prompt": "Create an aesthetic new custom widget for YouTube Studio with my channel stats, from the connector vidIQ for Claude",
+ "look": {
+  "level": 3,
+  "style": "Hundred blocks",
+  "idea": "Subscribers and how far the goal is",
+  "hero": "The subscriber count beside one hundred blocks",
+  "archetype": "dots",
+  "palette": "black card, cream ink, gold blocks",
+  "type": "default, bold count"
+ },
+ "hosts": [
+  "studio.youtube.com"
+ ],
+ "location": false,
+ "settings": [],
+ "input": true,
+ "connector": {
+  "name": "vidIQ for Claude",
+  "tools": [
+   "vidiq_user_channels"
+  ],
+  "reads": [
+   "vidiq_user_channels"
+  ]
+ },
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 60
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 120
+  }
+ ]
+}

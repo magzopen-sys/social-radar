@@ -1,0 +1,26 @@
+{
+ "skill": "fdf2773c.f485fa0d",
+ "harness": "1.1",
+ "name": "Daily Motivation",
+ "prompt": "Create an aesthetic new custom widget for motivation",
+ "look": {
+  "level": 3,
+  "style": "Week stairs",
+  "idea": "One motivating line and the week's climb",
+  "hero": "Today's line, bold",
+  "archetype": "level",
+  "palette": "black card, cream ink, gold stairs",
+  "type": "rounded, bold line"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
