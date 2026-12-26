@@ -23,7 +23,7 @@ const midnights = (now, n = 3) => Array.from({ length: n }, (_, i) => { const d 
 const settingsOf = ctx => ctx.settings ?? Object.fromEntries(Object.entries(widget.settings).map(([key, s]) => [key, s.default]));
 
 const P = (light, dark) => ({ light, dark }), FULL = { maxWidth: "infinity", maxHeight: "infinity" }, LEFT = { maxWidth: "infinity", frameAlign: "leading" };
-const GROUND = P("#930660", "#61073F"), INK = "#FFFFFF", GRAY = P("#FFFFFFC7", "#FFFFFFB8"), ACCENT = "#FED2A0";
+const GROUND = P("#161513", "#161513"), INK = "#F6EDD3", GRAY = "#F6EDD3B8", ACCENT = "#DCC57F";
 const ROOT = { containerBackground: { linear: [GROUND, GROUND] }, tint: ACCENT, color: INK, design: "rounded", fullBleed: true, padding: 0, align: "topLeading", ...FULL };
 const t = (s, font, weight = "regular", o = {}) => Text(String(s), { font, weight, color: INK, lineLimit: 1, ...o });
 const today = ctx => dayOf(ctx.now, ctx.timeZone);

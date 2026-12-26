@@ -36,7 +36,7 @@ const midnights = (now, n = 3) => Array.from({ length: n }, (_, i) => { const d 
 const settingsOf = ctx => ctx.settings ?? Object.fromEntries(Object.entries(widget.settings).map(([key, s]) => [key, s.default]));
 
 const P = (light, dark) => ({ light, dark }), FULL = { maxWidth: "infinity", maxHeight: "infinity" }, LEFT = { maxWidth: "infinity", frameAlign: "leading" };
-const GROUND = P("#FFFFFF", "#14161C"), INK = P("#1F2430", "#F2F3F7"), GRAY = P("#1F2430B3", "#F2F3F7B3"), RED = "#B3263A", ACCENT = P("#B3263A", "#F07A8A");
+const GROUND = P("#161513", "#161513"), INK = "#F6EDD3", GRAY = "#F6EDD3B8", RIBBON = "#DCC57F", ACCENT = "#DCC57F";
 const ROOT = { containerBackground: { linear: [GROUND, GROUND] }, tint: ACCENT, color: INK, fullBleed: true, padding: 0, align: "topLeading", ...FULL };
 const t = (s, font, weight = "regular", o = {}) => Text(String(s), { font, weight, color: INK, lineLimit: 1, ...o });
 
@@ -49,10 +49,10 @@ const open = (v, ...label) => Link("https://www.bible.com/bible/206/" + v[1], ..
 const ribbon = (ctx, w, h, x, big) => {
   const day = today(ctx);
   return ZStack({ align: "bottom", width: w, height: h, offset: { x, y: 0 } },
-    Path({ d: [["M", 0, 0], ["L", 1, 0], ["L", 1, 1], ["L", 0.5, 1 - 0.3 * w / h], ["L", 0, 1], ["Z"]], fill: RED, width: w, height: h }),
+    Path({ d: [["M", 0, 0], ["L", 1, 0], ["L", 1, 1], ["L", 0.5, 1 - 0.3 * w / h], ["L", 0, 1], ["Z"]], fill: RIBBON, width: w, height: h }),
     VStack({ spacing: 6, padding: { bottom: w * 0.3 + 6 } },
-      w > 30 ? t(sayDay(day, ctx.locale, { month: "short" }), 15, "semibold", { color: "#FFFFFF" }) : null,
-      t(partsOf(day).n, big, "bold", { color: "#FFFFFF" })));
+      w > 30 ? t(sayDay(day, ctx.locale, { month: "short" }), 15, "semibold", { color: "#161513" }) : null,
+      t(partsOf(day).n, big, "bold", { color: "#161513" })));
 };
 const another = (o, label = "Next verse") => Button({ action: "next" }, HStack({ height: 32, padding: { horizontal: 12 }, clip: "capsule", border: { color: { color: INK, opacity: 0.2 }, width: 1 }, ...o }, t(label, 15, "semibold")));
 const verse = (v, font, lines) => t(v[3], font, "semibold", { lineLimit: lines, lineGap: font > 13 ? 3 : 1, accentable: true, ...LEFT });
